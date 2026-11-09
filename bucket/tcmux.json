@@ -1,0 +1,20 @@
+{
+    "version": "3.4.0-fork.1",
+    "description": "tcmux: psmux fork with allow-passthrough and a bundled ConPTY",
+    "homepage": "https://github.com/Edemilorhea/psmux",
+    "license": "MIT",
+    "url": "https://github.com/Edemilorhea/psmux/releases/download/v3.4.0-fork.1/psmux-fork-3.4.0-fork.1-x64.zip",
+    "hash": "e10dbc54e7498d512c497bad5be6767991cfb8a5fa3964dd48a3986a832617ed",
+    "bin": [
+        [
+            "psmux.exe",
+            "tcmux"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "psmux.exe",
+            "tcmux"
+        ]
+    ]
+}
