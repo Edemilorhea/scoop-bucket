@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Top status bar for GlazeWM that works with or without Windows Explorer",
     "homepage": "https://github.com/Edemilorhea/tczbar",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Edemilorhea/tczbar/releases/download/v0.1.0/tczbar-0.1.0-x64.zip",
-            "hash": "883daf9055aace0268acf0f9f28e3182321b7069c47c5e2888218512be561413"
+            "url": "https://github.com/Edemilorhea/tczbar/releases/download/v0.1.1/tczbar-0.1.1-x64.zip",
+            "hash": "53d937926a2e4f702ad899ce20d506375225396a7b64b0c7682e4928d5336905"
         }
     },
     "bin": "tczbar.exe",
