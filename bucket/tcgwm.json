@@ -1,13 +1,13 @@
 {
-    "version": "3.10.1-tc.1",
+    "version": "3.10.1-tc.2",
     "description": "Personal build of the GlazeWM tiling window manager with selected fixes (unofficial)",
     "homepage": "https://github.com/Edemilorhea/tcgwm",
     "license": "GPL-3.0-only",
     "notes": "Replaces the official glazewm package. Uninstall glazewm before you install tcgwm.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Edemilorhea/tcgwm/releases/download/v3.10.1-tc.1/tcgwm-3.10.1-tc.1-x64.zip",
-            "hash": "fa3e0d83f696dbfd7e5b7b22c2eff9275dddfa5408b9aa1992b4f0ff9f6d1843"
+            "url": "https://github.com/Edemilorhea/tcgwm/releases/download/v3.10.1-tc.2/tcgwm-3.10.1-tc.2-x64.zip",
+            "hash": "1c5455b298a49d7cc8e4bc4cf0152b432371a9913af4982bfb98496d81c50849"
         }
     },
     "bin": "cli\\glazewm.exe",
